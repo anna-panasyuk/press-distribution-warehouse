@@ -1,0 +1,10 @@
+LOAD DATA
+INFILE 'dane/p_05_panstwo.csv'
+INTO TABLE p_05_panstwo
+APPEND
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+TRAILING NULLCOLS
+(
+    id_panstwa,
+    nazwa
+)

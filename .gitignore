@@ -1,0 +1,9 @@
+**/*.localz
+**/*.local
+**/*.git
+**/*.DS_Store
+.claude/
+01-baza/raporty/*.bad
+01-baza/raporty/*.log
+schemat bazy/
+*.dmd
